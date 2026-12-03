@@ -21,7 +21,7 @@ An embedded **Voltage Spike Detection & Active Surge Protection System** built w
 ### Real-Time System States
 | Normal State | Warning State | Tripped State |
 | :---: | :---: | :---: |
-| <img src="docs/normal_state.jpg" alt="Normal State" width="240"/> | <img src="docs/warning_state.jpg" alt="Warning State" width="240"/> | <img src="docs/tripped_state.jpg" alt="Tripped State" width="240"/> |
+| <img src="docs/normal_state.jpeg" alt="Normal State" width="240"/> | <img src="docs/warning_state.jpeg" alt="Warning State" width="240"/> | <img src="docs/tripped_state.jpeg" alt="Tripped State" width="240"/> |
 | *Nominal line voltage; load active* | *Elevated transient threshold detected* | *Surge trip; relay cut off & alert sent* |
 
 ---
@@ -31,7 +31,7 @@ An embedded **Voltage Spike Detection & Active Surge Protection System** built w
 ### KiCad Schematic & Layout (1:1 View)
 | Schematic Capture | PCB Layout |
 | :---: | :---: |
-| <img src="docs/kicad_img.jpeg" alt="KiCad View 1" width="260" height="260"/> | <img src="docs/kicad_img2.jpeg" alt="KiCad View 2" width="260" height="260"/> |
+| <img src="docs/kicad_img.jpeg" alt="KiCad View 1" width="260" height="260"/> | <img src="docs/kicad_img2.png" alt="KiCad View 2" width="260" height="260"/> |
 
 ### 3D PCB Render
 <img src="docs/pcb_3d.jpeg" alt="3D PCB Render" width="520"/>
