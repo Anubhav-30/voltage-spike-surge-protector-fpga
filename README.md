@@ -31,7 +31,7 @@ An embedded **Voltage Spike Detection & Active Surge Protection System** built w
 ### KiCad Schematic & Layout (1:1 View)
 | Schematic Capture | PCB Layout |
 | :---: | :---: |
-| <img src="docs/kicad_img.jpeg" alt="KiCad View 1" width="260" height="260"/> | <img src="docs/kicad_img2.jpeg" alt="KiCad View 2" width="260" height="260"/> |
+| <img src="docs/kicad_img.jpeg" alt="KiCad View 1" width="260" height="260"/> | <img src="docs/kicad_img2.png" alt="KiCad View 2" width="260" height="260"/> |
 
 ### 3D PCB Render
 <img src="docs/pcb_3d.jpeg" alt="3D PCB Render" width="520"/>
