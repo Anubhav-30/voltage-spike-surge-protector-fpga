@@ -1,0 +1,30 @@
+// top.cst - Tang Nano 9K pin constraints for the transformer prediction system
+// Clock and buttons
+IO_LOC  "clk"          52;  IO_PORT "clk"          IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "btn_reset_n"   3;  IO_PORT "btn_reset_n"  IO_TYPE=LVCMOS18 PULL_MODE=UP;
+
+// ADS1115 (I2C, open drain)
+IO_LOC  "i2c_scl"      25;  IO_PORT "i2c_scl"      IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC  "i2c_sda"      26;  IO_PORT "i2c_sda"      IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+
+// A7670C UART (FPGA TX -> module RXD)
+IO_LOC  "sim_tx"       27;  IO_PORT "sim_tx"       IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+
+// Relay module IN pins (open drain: low = relay ON, released = OFF)
+IO_LOC  "relay_trip"   29;  IO_PORT "relay_trip"   IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC  "relay_yel"    30;  IO_PORT "relay_yel"    IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC  "relay_aux"    33;  IO_PORT "relay_aux"    IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+// Onboard LEDs (active low)
+IO_LOC  "led_n[0]"     10;  IO_PORT "led_n[0]"     IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_n[1]"     11;  IO_PORT "led_n[1]"     IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_n[2]"     13;  IO_PORT "led_n[2]"     IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_n[3]"     14;  IO_PORT "led_n[3]"     IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_n[4]"     15;  IO_PORT "led_n[4]"     IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8;
+IO_LOC  "led_n[5]"     16;  IO_PORT "led_n[5]"     IO_TYPE=LVCMOS18 PULL_MODE=UP DRIVE=8;
+
+// Onboard HDMI (differential pairs, p,n)
+IO_LOC  "tmds_clk_p"   69,68;  IO_PORT "tmds_clk_p"   PULL_MODE=NONE DRIVE=8;
+IO_LOC  "tmds_d_p[0]"  71,70;  IO_PORT "tmds_d_p[0]"  PULL_MODE=NONE DRIVE=8;
+IO_LOC  "tmds_d_p[1]"  73,72;  IO_PORT "tmds_d_p[1]"  PULL_MODE=NONE DRIVE=8;
+IO_LOC  "tmds_d_p[2]"  75,74;  IO_PORT "tmds_d_p[2]"  PULL_MODE=NONE DRIVE=8;
