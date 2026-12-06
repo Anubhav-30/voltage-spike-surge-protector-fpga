@@ -21,7 +21,7 @@ An embedded **Voltage Spike Detection & Active Surge Protection System** built w
 ### Real-Time System States
 | Normal State | Warning State | Tripped State |
 | :---: | :---: | :---: |
-| <img src="docs/normal_state.jpeg" alt="Normal State" width="240"/> | <img src="docs/warning_state.jpeg" alt="Warning State" width="240"/> | <img src="docs/tripped.jpeg" alt="Tripped State" width="240"/> |
+| <img src="docs/normal_state.jpeg" alt="Normal State" width="240"/> | <img src="docs/warning_state.jpeg" alt="Warning State" width="240"/> | <img src="docs/tripped.jpeg.jpeg" alt="Tripped State" width="240"/> |
 | *Nominal line voltage; load active* | *Elevated transient threshold detected* | *Surge trip; relay cut off & alert sent* |
 
 ---
