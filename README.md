@@ -4,7 +4,7 @@
 [![Hardware](https://img.shields.io/badge/Hardware-Tang_Nano_9K_FPGA-0F372B?style=for-the-badge)](#)
 [![PCB Design](https://img.shields.io/badge/EDA-KiCad_PCB-1E40AF?style=for-the-badge)](#)
 
-> 🚀 **[CLICK HERE TO LAUNCH THE LIVE INTERACTIVE SIMULATION](https://inspiring-daffodil-416b28.netlify.app/)** — *Experience real-time spike injection, multi-stage protection tripping, and live system telemetry directly in your browser.*
+> 🚀 **[CLICK HERE TO LAUNCH THE LIVE INTERACTIVE SIMULATION](https://magenta-sherbet-930015.netlify.app/)** — *Experience real-time spike injection, multi-stage protection tripping, and live system telemetry directly in your browser.*
 
 ---
 
